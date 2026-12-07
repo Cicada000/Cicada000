@@ -10,15 +10,15 @@
 </div>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-265%20hrs%202%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-266%20hrs%2028%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                202 commits         ██████░░░░░░░░░░░░░░░░░░░   22.98 % 
-🌆 Daytime                283 commits         ████████░░░░░░░░░░░░░░░░░   32.20 % 
-🌃 Evening                350 commits         ██████████░░░░░░░░░░░░░░░   39.82 % 
-🌙 Night                  44 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
+🌞 Morning                217 commits         ██████░░░░░░░░░░░░░░░░░░░   24.25 % 
+🌆 Daytime                284 commits         ████████░░░░░░░░░░░░░░░░░   31.73 % 
+🌃 Evening                350 commits         ██████████░░░░░░░░░░░░░░░   39.11 % 
+🌙 Night                  44 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
 ```
 
 
@@ -28,52 +28,53 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-JavaScript               3 hrs 49 mins       █████████░░░░░░░░░░░░░░░░   35.27 % 
-Vue                      1 hr 24 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.94 % 
-JSON                     1 hr 11 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
-Markdown                 1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
-Other                    59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+JavaScript               4 hrs 9 mins        █████████░░░░░░░░░░░░░░░░   34.53 % 
+Other                    1 hr 46 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.73 % 
+Vue                      1 hr 24 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.66 % 
+JSON                     1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
+Markdown                 1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 17 mins       ████████████░░░░░░░░░░░░░   48.89 % 
-Copilot CLI              2 hrs 55 mins       ███████░░░░░░░░░░░░░░░░░░   26.96 % 
-Codex Vscode             1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.89 % 
-IntelliJ IDEA            1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.19 % 
-Copilot                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
+VS Code                  6 hrs 29 mins       █████████████░░░░░░░░░░░░   53.94 % 
+Copilot CLI              2 hrs 55 mins       ██████░░░░░░░░░░░░░░░░░░░   24.30 % 
+Codex Vscode             1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
+IntelliJ IDEA            1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
+Copilot                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
 
 🐱‍💻 Projects: 
-project-network-screen   5 hrs 24 mins       ████████████░░░░░░░░░░░░░   49.96 % 
-Multimedia Display       2 hrs 27 mins       ██████░░░░░░░░░░░░░░░░░░░   22.66 % 
-oa-next-server           1 hr 13 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.31 % 
-Hugo-Theme-Seiheki-Templa51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
-oa-next-ui               15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
+project-network-screen   5 hrs 24 mins       ███████████░░░░░░░░░░░░░░   45.02 % 
+Multimedia Display       2 hrs 27 mins       █████░░░░░░░░░░░░░░░░░░░░   20.42 % 
+oa-next-server           1 hr 13 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
+VV                       1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
+Hugo-Theme-Seiheki-Templa51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
 
 💻 Operating System: 
-Mac                      10 hrs 50 mins      █████████████████████████   100.00 % 
+Mac                      10 hrs 50 mins      ███████████████████████░░   90.12 % 
+Linux                    1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 30 mins (78.49%)
+⏱ AI Coding Time: 9 hrs 34 mins (79.59%)
 
-✍️ 2,060 lines written by AI, 31 lines written by hand (98.52% AI-written)
+✍️ 2,060 lines written by AI, 32 lines written by hand (98.47% AI-written)
 
-🔤 2,965,157 Input Tokens, 704,188 Output Tokens
+🔤 2,967,585 Input Tokens, 705,063 Output Tokens
 
-💵 $15.56 Estimated AI Cost This Week
+💵 $15.58 Estimated AI Cost This Week
 
-🧠 27 AI Sessions, 74 AI Prompts
+🧠 28 AI Sessions, 89 AI Prompts
 
 GPT                      2,115 lines         █████████████████████████   100.00 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.52% of written lines came from AI
-📝 Concise Prompter — average 103 characters per prompt
+🤖 AI-Driven — 98.47% of written lines came from AI
+📝 Concise Prompter — average 125 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 2.4% of changed lines were hand-edited
+🚀 High AI Trust — 2.44% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -89,7 +90,7 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 07:54:11 UTC
+ Last Updated on 07/12/2026 08:41:01 UTC
 <!--END_SECTION:waka-->
 
 ### More About Me
