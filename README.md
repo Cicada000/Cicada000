@@ -10,8 +10,7 @@
 </div>
 
 <!--START_SECTION:waka-->
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-293%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-298%20hrs%2014%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -29,52 +28,53 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Swift                    15 hrs 34 mins      ██████████████░░░░░░░░░░░   55.98 % 
-Markdown                 3 hrs 59 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.34 % 
-Other                    2 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.91 % 
-Python                   1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
-Vue                      1 hr 51 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
+Swift                    12 hrs 9 mins       ███████████░░░░░░░░░░░░░░   42.17 % 
+Markdown                 5 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   18.87 % 
+Python                   3 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.54 % 
+Vue                      2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
+CSS                      1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.77 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 5 mins       ██████████░░░░░░░░░░░░░░░   39.87 % 
-Codex Vscode             8 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   29.56 % 
-Antigravity Desktop      6 hrs 9 mins        ██████░░░░░░░░░░░░░░░░░░░   22.13 % 
-Opencode Cli             2 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.82 % 
-OpenCode                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
+VS Code                  11 hrs 11 mins      ██████████░░░░░░░░░░░░░░░   38.85 % 
+Codex Vscode             9 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   33.84 % 
+Antigravity Desktop      4 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
+Opencode Cli             3 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
+OpenCode                 16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
 
 🐱‍💻 Projects: 
-EmulsionLab              19 hrs 13 mins      █████████████████░░░░░░░░   69.14 % 
-News-Management          4 hrs 40 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.82 % 
-qin                      1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
-oa-next-ui               1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
-project-network-screen   52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
+EmulsionLab              15 hrs 28 mins      █████████████░░░░░░░░░░░░   53.69 % 
+News-Management          10 hrs 54 mins      █████████░░░░░░░░░░░░░░░░   37.86 % 
+project-network-screen   55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
+VV                       48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
+oa-next-ui               36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
 
 💻 Operating System: 
-Mac                      27 hrs 48 mins      █████████████████████████   100.00 % 
+Mac                      28 hrs 49 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 26 hrs 23 mins (94.9%)
+⏱ AI Coding Time: 27 hrs 28 mins (95.35%)
 
-✍️ 4,242 lines written by AI, 32 lines written by hand (99.25% AI-written)
+✍️ 7,125 lines written by AI, 29 lines written by hand (99.59% AI-written)
 
-🔤 28,025,211 Input Tokens, 1,579,001 Output Tokens
+🔤 27,305,737 Input Tokens, 2,260,885 Output Tokens
 
-💵 $339.76 Estimated AI Cost This Week
+💵 $409.92 Estimated AI Cost This Week
 
-🧠 52 AI Sessions, 222 AI Prompts
+🧠 63 AI Sessions, 226 AI Prompts
 
-GPT                      4,637 lines         █████████████████████████   100.00 % 
+GPT                      7,652 lines         █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.25% of written lines came from AI
-📝 Concise Prompter — average 116 characters per prompt
+🤖 AI-Driven — 99.59% of written lines came from AI
+📝 Concise Prompter — average 114 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 1.11% of changed lines were hand-edited
+🚀 High AI Trust — 1.68% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -90,7 +90,7 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 05:42:08 UTC
+ Last Updated on 19/12/2026 05:31:38 UTC
 <!--END_SECTION:waka-->
 
 ### More About Me
