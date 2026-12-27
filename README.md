@@ -10,8 +10,7 @@
 </div>
 
 <!--START_SECTION:waka-->
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-318%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-323%20hrs%2030%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -29,50 +28,49 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    4 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   24.76 % 
-Vue                      4 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   21.68 % 
-Bash                     2 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
-Git Config               2 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.48 % 
-Markdown                 1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
+Other                    5 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   25.68 % 
+Vue                      4 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   20.80 % 
+Bash                     2 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.05 % 
+Git Config               2 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
+Markdown                 1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 45 mins       ██████████░░░░░░░░░░░░░░░   39.77 % 
-Antigravity Desktop      7 hrs 41 mins       ██████████░░░░░░░░░░░░░░░   39.38 % 
-Codex Vscode             3 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
-Antigravity              28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
-IntelliJ IDEA            27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
+Antigravity Desktop      8 hrs 18 mins       ██████████░░░░░░░░░░░░░░░   40.82 % 
+VS Code                  7 hrs 58 mins       ██████████░░░░░░░░░░░░░░░   39.18 % 
+Codex Vscode             3 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+Antigravity              28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
+IntelliJ IDEA            27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
 
 🐱‍💻 Projects: 
-Meal-Voucher-System      13 hrs 48 mins      ██████████████████░░░░░░░   70.67 % 
-News-Management          2 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.85 % 
-Yolo-Train               1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
-餐券系统原型                   47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
-wangkedeyuanxin          24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+Meal-Voucher-System      13 hrs 48 mins      █████████████████░░░░░░░░   67.78 % 
+News-Management          2 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
+Yolo-Train               1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.19 % 
+EmulsionLab              51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
+餐券系统原型                   47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 % 
 
 💻 Operating System: 
-Mac                      19 hrs 15 mins      █████████████████████████   98.63 % 
-Linux                    16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.37 % 
+Mac                      20 hrs 21 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 34 mins (95.09%)
+⏱ AI Coding Time: 19 hrs 24 mins (95.29%)
 
 ✍️ 1,369 lines written by AI, 78 lines written by hand (94.61% AI-written)
 
-🔤 3,901,948 Input Tokens, 383,821 Output Tokens
+🔤 3,608,112 Input Tokens, 394,513 Output Tokens
 
-💵 $27.26 Estimated AI Cost This Week
+💵 $23.78 Estimated AI Cost This Week
 
-🧠 34 AI Sessions, 204 AI Prompts
+🧠 35 AI Sessions, 207 AI Prompts
 
 GPT                      1,408 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 94.61% of written lines came from AI
-📝 Concise Prompter — average 108 characters per prompt
+📝 Concise Prompter — average 109 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 5.63% of changed lines were hand-edited
 ```
@@ -90,7 +88,7 @@ C                        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 06:20:54 UTC
+ Last Updated on 27/12/2026 06:08:50 UTC
 <!--END_SECTION:waka-->
 
 ### More About Me
